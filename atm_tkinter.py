@@ -4,19 +4,19 @@ from datetime import datetime
 
 accounts = {
     "1001": {
-        "name": "Ram",
+        "name": "Jyothi",
         "pin": "1234",
         "balance": 5000.0,
         "history": ["Account Opened: Rs. 5000.00"]
     },
     "1002": {
-        "name": "Sita",
+        "name": "Latha",
         "pin": "4321",
         "balance": 8000.0,
         "history": ["Account Opened: Rs. 8000.00"]
     },
     "1003": {
-        "name": "Lakshman",
+        "name": "Shilpa",
         "pin": "1111",
         "balance": 3000.0,
         "history": ["Account Opened: Rs. 3000.00"]
